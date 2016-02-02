@@ -1,0 +1,131 @@
+= Assembly =
+
+== Servos ==
+
+Since the servos I bought did not turn over 90 degrees, I had to fix them. Skip this step if yours are special for continuous rotation.
+
+* Remove the screws from the rear
+* Remove the front cover, where the servo shaft stands out
+* Take a good look at the position of gears, or better, take a photo. If you forget this you're lost:-D
+* Extract the big wheel (the one with a stop pin)
+* File the pin out
+* Put all gears in place (try not to touch grease)
+
+[[Imagen:IMG_4194.JPG|border|frameless|200px]][[Imagen:IMG_4197.JPG|border|frameless|200px]][[Imagen:IMG_4204.JPG|border|frameless|200px]]
+
+* Remove the pot from the back
+* If you dare, replace it with a fixed resistor. If you are a coward (like me) just leave it out so you can adjust it later.
+* Re-set everything in place
+* Pray it works :-)
+
+[[Imagen:IMG_4200.JPG|border|frameless|200px]][[Imagen:IMG_4202.JPG|border|frameless|200px]][[Imagen:IMG_4203.JPG|border|frameless|200px]]
+
+== The body == 
+
+I have seen many tiny robots that look like rodents and do not work as''pet''. The Minidron have a stronger presence, at least the size of a puppy. As more 'professional' seems the box, better will look the robot.
+
+The box is the chassis and the body. It must be tough enought to not bend when you put your computer on it. It also must support the holes for the servo without breaking or cracking.
+
+The box I chose -the IKEA ''vessla''- has a good size. And it comes with four casters, those wheels that move in all directions.
+
+Just make a few holes. With minidrill you do it in a minute, but take care of the speed because it will melt the plastic and you will have to chip the burrs out with a cutter.
+
+* Remove the two front wheels. In case of using a ''vessle'' box, you choose the front side (it is symmetric).
+* Put the servos beside the box and draw the area to cut out with pencil or marker
+* Cut the plastic with the minidrill saw or a cutter (watch your fingers!)
+
+[[Imagen:IMG_4212.JPG|border|frameless|250px]][[Imagen:IMG_4219.JPG|border|frameless|250px]][[Imagen:IMG_4207.JPG|border|frameless|250px]]
+
+* Make the necessary holes to secure the servo. There is not too much room, so go slowly.
+* Fix the servo with screws outside de box and nuts inside, to avoid stumbling over the wheel.
+
+[[Imagen:IMG_4207.JPG|border|frameless|250px]][[Imagen:IMG_4224.JPG|border|frameless|250px]][[Imagen:IMG_4225.JPG|border|frameless|250px]]
+
+* To give more strength to this fixing, I added a couple of ''L'' shaped plates I bought in [http://www.superrobotica.com/S360216.htm superinventos]. They re not necessary, but I had them around.
+
+[[Image: IMG_4215.JPG | border | frameless | 250px]] [[Image: IMG_4216.JPG | border | frameless | 250px]]
+
+== Wheels ==
+
+It seems the easiest part, but it has its issues.
+
+=== Size Matters ===
+
+Large wheels make the robot go faster, but require more powerful motors or servos. And it is harder to control movement in a straight line.
+
+Also bear in mind the dimensions of the bottom of the robot, to avoid the ground.
+
+
+=== Two? Three? Four? ===
+
+You can mount a robot with two front wheels, independently powered, and a third caster (like supermarket carts).
+
+You can also use an axle with two-wheel drive like a car, and add one or two more for steering. It doesn't mind where you put the motor, front or back. Cars usually work with front steering wheels, but the forklifts, for example, are just the opposite.
+
+I opted  out for the first option for simplicity. You only need a servo (continuous rotation) at each drive wheel and one (or two) caster.
+
+[[Image: IMG_4220.JPG | border | frameless | 200px]] [[Image: IMG_4221.JPG | border | frameless | 200px]]
+[[Image: IMG_4227.JPG | border | frameless | 200px]]
+
+With a couple of small screws I sticked the servo arm to the wheel. Eventually I had to drill a hole in the hub of the wheel to pass the screwdriver thru and screw the servo.
+
+== The Brain ==
+
+The robot has to move around and allow remote control, which means you have to put at least one camera on it. And a system to send commands remotely.
+
+Sounds complicated, but we can get all this (and more) with only two things: a netbook and an Arduino.
+
+=== An Ardu-what? ===
+
+Arduino is a small circuit board with two great virtues: it is free hardware and it can be programmed thru USB to do whatever we want. It also takes power from the USB cable, so no extra batteries are required. The power that sends the netbook USB can move our servos without problems.
+
+The first step is [[minidron:Remote_control_software | programming it]]. After loading the software it can be unplugged without fear of deletion.
+
+The following step is wiring. It is not difficult, but you should not go wrong!
+
+To avoid cutting servo wires, you can buy [http://www.dealextreme.com/details.dx/sku.11985~r.15067963 standard servo extenders], which are very cheap. Connect one end to servo and cut the other other end, stripping the three cables. Colors are very important!.
+
+Servo wires are very thin and if you plug them into the Arduino female connectors they get out easily. You might find these male pins or unsolder them from some old CD player, but for me a piece of slightly thicker wire that fits well into the connectors worked well. And I only had to roll the end of the servo cable.
+
+* Join the '''RED''' wires from both servos and plug them in the '''Power''' connector of Arduino, where it says  '''V5'''
+* Join the '''BLACK''' wires from both servos and plug them in the '''Power''' connector the Arduino, which says '''GND'''
+
+[[Image: IMG_4228.JPG | border | frameless | 200px]] [[Image: IMG_4231.JPG | border | frameless | 200px]]
+
+* Connect the '''WHITE''' cable from one servo to '''DIGITAL''' connector of Arduino  where it says ''1''
+* Connect the '''WHITE''' cable from the other servo to '''DIGITAL'''connector of Arduino where it says ''7''
+
+I used 1 and 7 in my program, but you could use either. Of course, It is better to choose separate numbers to avoid wires to touch during the tests.
+
+[[Image: IMG_4234.JPG | border | frameless | 200px]] [[Image: IMG_4233.JPG | border | frameless | 200px]]
+
+ REMEMBER:
+ Red Wire -> +5 V
+ Black Wire -> GND
+ White Wire -> Digital 2 and 7
+
+---
+
+=== The Mini-notebook (or netbook) ===
+
+To attach the netbook under the cover of the Ikea box, you have to drill holes in refrigerator tray. Also make some holes to connect an USB cable and notebook charger, so you do not need to remove the''brain''every time it get discharged.
+
+[[Image: IMG_4239.JPG | border | frameless | 200px]] [[Image: IMG_4253.JPG | border | frameless | 200px]]
+
+The tray I chose has the right size for my netbook with a very little margin for the screws, so I did a cover for these not to scratch the computer. I thought about isolating them with duct tape, but they look cooler with these tubes from an antenna cable.
+
+[[Image: IMG_4256.JPG | border | frameless | 200px]] [[Image: IMG_4258.JPG | border | frameless | 200px]]
+
+Use the tray as a guide for marking holes in the cover of the container from Ikea. Beware of the markers, they are treacherous!
+
+[[Image: IMG_4241.JPG | border | frameless | 200px]] [[Image: IMG_4246.JPG | border | frameless | 200px]]
+
+We must also cut a slot in the cover to insert your computer screen. Thus, our robot will have a face that we can control remotely.
+
+[[Image: IMG_4249.JPG | border | frameless | 200px]]
+
+With butterfly nuts we put on and remove the tray in a second (or two). Notice that the screen is visible at the top slot while the keyboard is protected from outside tampering. If the netbook is too low, add styrofoam, sponge or any padding underneath. It must withstand the heat without melting or burning because the netbook gets quite hot.
+
+== Next ==
+
+[[Remote control software | Remote control software]]
