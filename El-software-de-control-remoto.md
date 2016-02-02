@@ -1,5 +1,5 @@
-![Web Interface](wiki/images/Minidron-web-interface.jpg "fig:web interrface")
 ![Web Interface](wiki/images/Minidron-web-interface.jpg)
+
 El software necesario se divide en dos piezas:
 
 * El programa que usas para controlar remotamente el minidron
