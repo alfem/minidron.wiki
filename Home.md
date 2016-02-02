@@ -8,9 +8,9 @@ But they are expensive. And they do not do great things.
 
 I am aimed in facilitating the building of a home robot, allowing experimentation without big money expenses.  
 
-[http://www.youtube.com/watch?v=tDVqvDAKdFc&feature=player_detailpage](Minidron Video)
+[Minidron Video](http://www.youtube.com/watch?v=tDVqvDAKdFc&feature=player_detailpage)
 
-[http://www.ikeahackers.net/2013/09/minidron-cute-telecontrol-robot.html](Minidron in IkeaHacks)
+[Minidron in IkeaHacks](http://www.ikeahackers.net/2013/09/minidron-cute-telecontrol-robot.html)
 
 ## Requirements 
 
