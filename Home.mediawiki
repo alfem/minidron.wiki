@@ -42,10 +42,10 @@ And the tools:
 
 == Step by Step ==
 
-* [[minidron:Where to get parts?|Where to get parts?]]
-* [[Minidron: Assembly | Assembly]]
-* [[Minidron: Remote control software | Remote control software]]
-* [[Minidron: Future | Future]]
+* [[Where to get parts?|Where to get parts?]]
+* [[Assembly | Assembly]]
+* [[Remote control software | Remote control software]]
+* [[Future | Future]]
 
 == Contact ==
 
