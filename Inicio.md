@@ -1,8 +1,8 @@
-#  Minidron, un robot casero, fácil y asequible 
+# Minidron, un robot casero, fácil y asequible 
 
 ![Minidron](wiki/images/Minidron.jpg "fig:Minidron")
 
-[[English version|Hom]]
+[[English version|Home]]
 
 Me encantan los robots. 
 
