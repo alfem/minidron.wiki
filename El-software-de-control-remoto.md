@@ -1,4 +1,4 @@
-![Web Interface](wiki/images/Minidron-web-interface.jpg)
+![Web Interface](https://raw.githubusercontent.com/wiki/alfem/minidron/images/Minidron-web-interface.jpg)
 
 El software necesario se divide en dos piezas:
 
