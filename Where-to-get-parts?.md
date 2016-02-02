@@ -1,5 +1,7 @@
-== A medium-size plastic box for chassis and body ==
-[[Image: IMG_4213.JPG | thumb | 250px | right]]
+# A medium-size plastic box for chassis and body 
+
+![Box](https://raw.githubusercontent.com/wiki/alfem/minidron/images/IMG_4213.JPG)
+
 You can use any storage plastic box, the kind you find in one-dollar stores, or any container easy to cut but tough.
 
 After looking at several sites without finding the perfect box, I went to Ikea (looking for wheels actually) and I found the box [http://www.ikea.com/us/en/search/?query=vessla vessla ] which exists in several colors and also comes with wheels. I also bought a set of ''Slugger'' wheels but finally I have not used them.
