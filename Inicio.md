@@ -1,6 +1,6 @@
 # Minidron, un robot casero, fácil y asequible 
 
-![Minidron](wiki/images/Minidron.jpg "fig:Minidron")
+![Minidron](https://raw.githubusercontent.com/wiki/alfem/minidron/images/Minidron.jpg "fig:Minidron")
 
 [[English version|Home]]
 
