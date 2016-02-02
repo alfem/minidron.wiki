@@ -2,6 +2,8 @@
 
 ![Minidron](wiki/images/Minidron.jpg "fig:Minidron")
 
+[[Spanish version|Inicio]]
+
 I love robots. 
 
 But they are expensive. And they do not do great things.
