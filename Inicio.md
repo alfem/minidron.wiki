@@ -10,11 +10,10 @@ Pero son caros. Y no hacen grandes cosas.
 
 Mi propósito es facilitar la construcción de un robot casero, que permita experimentar sin grandes desembolsos de dinero.
 
-[http://www.youtube.com/watch?v=tDVqvDAKdFc&feature=player_detailpage Video de Minidrón]
 
 [Presentación informal e improvisada de Minidrón durante el V Concurso Universitario de Software Libre](http://vimeo.com/34838294)
 
-[Minidron Video](http://www.youtube.com/watch?v=tDVqvDAKdFc&feature=player_detailpage)
+[Video de Minidron](http://www.youtube.com/watch?v=tDVqvDAKdFc&feature=player_detailpage)
 
 [Minidron en IkeaHacks](http://www.ikeahackers.net/2013/09/minidron-cute-telecontrol-robot.html)
 
