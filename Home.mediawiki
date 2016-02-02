@@ -1,5 +1,5 @@
 == Minidron a home robot, easy and affordable ==
-[[Imagen:Minidron.jpg|right|thumb|350px|The Minidron]]
+[[Image:wiki/images/Minidron.jpg|right|thumb|350px|The Minidron]]
 
 I love robots. 
 
