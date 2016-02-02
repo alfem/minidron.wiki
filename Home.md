@@ -8,21 +8,20 @@ But they are expensive. And they do not do great things.
 
 I am aimed in facilitating the building of a home robot, allowing experimentation without big money expenses.  
 
-[http://www.youtube.com/watch?v=tDVqvDAKdFc&feature=player_detailpage Minidron Video]
+[http://www.youtube.com/watch?v=tDVqvDAKdFc&feature=player_detailpage](Minidron Video)
 
-[http://www.ikeahackers.net/2013/09/minidron-cute-telecontrol-robot.html Minidron in IkeaHacks]
+[http://www.ikeahackers.net/2013/09/minidron-cute-telecontrol-robot.html](Minidron in IkeaHacks)
 
-== Requirements ==
+## Requirements 
 
 * No soldering
 * No electronics knowledge
 * Easy to find components
 * Week-end feasible project (now you have the how-to, obviously)
 
-== Here we go! ==
+## Here we go! 
 
 After thinking a lot -and being realistic- I decided to start with a ''dron''. A ''dron'' is similar to a robot, but it is not autonomous, on the opposite it is remote controlled like telecontrolled airplanes or cars.
-
 
 Components are:
 
@@ -41,14 +40,14 @@ And the tools:
 * Pliers
 * Minidrill
 
-== Step by Step ==
+## Step by Step 
 
 * [[Where to get parts?|Where to get parts?]]
 * [[Assembly | Assembly]]
 * [[Remote control software | Remote control software]]
 * [[Future | Future]]
 
-== Contact ==
+## Contact 
 
 If you have any questions or suggestions, do not hesitate to ask: "alfonso AT el-magnifico.org"
 
