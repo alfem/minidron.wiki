@@ -1,6 +1,6 @@
 # A medium-size plastic box for chassis and body 
 
-![Box](https://raw.githubusercontent.com/wiki/alfem/minidron/images/IMG_4213.JPG)
+![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4213.JPG)
 
 You can use any storage plastic box, the kind you find in one-dollar stores, or any container easy to cut but tough.
 
@@ -12,8 +12,8 @@ Keys to choose your box:
 * Nothing below the box must obstruct the wheels
 * It must fit your netbook
 
-== Two continuous rotation servos  ==
-[[Image: IMG_4193.JPG | thumb | 250px | right]]
+# Two continuous rotation servos 
+![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4193.JPG)
 
 Wheels can move in two or three ways:
 
