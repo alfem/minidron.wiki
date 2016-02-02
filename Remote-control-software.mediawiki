@@ -1,0 +1,17 @@
+[[Imagen:Minidron-web-interface.jpg|right|thumb|250px|Web Interface]]
+Software needed to control this dron is composed of two pieces:
+
+* The program used to remote control Minidron (Python and Pygame)
+* The miniprogram Arduino takes to move servos (Arduino specific language)
+
+As soon as I can, I will document this clearly, but right now all the software is versioned here:
+
+https://github.com/alfem/minidron
+
+Download the new version in /trunk. It is fully functional including an easy web interface!
+
+If you are in a hurry, contact me (alfonso@el-magnifico.org)
+
+== Next ==
+
+[[Future | Future]]
