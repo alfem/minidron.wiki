@@ -1,9 +1,9 @@
 == Minidron a home robot, easy and affordable ==
 [[Image:images/Minidron.jpg]]
 
-![Rooted phylogram, via Phylo.draw](Minidron.jpg "fig:Rooted phylogram, via Phylo.draw")
+
 ![Rooted phylogram, via Phylo.draw](images/Minidron.jpg "fig:Rooted phylogram, via Phylo.draw")
-![Rooted phylogram, via Phylo.draw](wiki/images/Minidron.jpg "fig:Rooted phylogram, via Phylo.draw")
+
 
 
 [[File:wiki/images/Minidron.jpg]]
