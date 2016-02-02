@@ -2,7 +2,7 @@
 [[Image:images/Minidron.jpg]]
 
 
-![Rooted phylogram, via Phylo.draw](images/Minidron.jpg "fig:Rooted phylogram, via Phylo.draw")
+![Rooted phylogram, via Phylo.draw](wiki/images/Minidron.jpg "fig:Rooted phylogram, via Phylo.draw")
 
 
 
