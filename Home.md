@@ -1,12 +1,7 @@
-== Minidron a home robot, easy and affordable ==
-[[Image:images/Minidron.jpg]]
+# Minidron a home robot, easy and affordable
 
+![Minidron](wiki/images/Minidron.jpg "fig:Minidron")
 
-![Rooted phylogram, via Phylo.draw](wiki/images/Minidron.jpg "fig:Rooted phylogram, via Phylo.draw")
-
-
-
-[[File:wiki/images/Minidron.jpg]]
 I love robots. 
 
 But they are expensive. And they do not do great things.
