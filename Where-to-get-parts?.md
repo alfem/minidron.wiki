@@ -69,8 +69,7 @@ It is a great Brain, easy to program (in high level languages), and includes its
 In addition, the screen will be the ''face''of the robot, so it looks more friendly.
 
 # A refrigerator tray and a box of cotton swabs 
-
-![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4238.JPG)
+![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4262.JPG)![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4238.JPG)
 
 Yes, you have read it correctly. The point is saving money using ordinary things.
 
