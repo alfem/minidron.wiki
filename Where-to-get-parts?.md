@@ -29,7 +29,8 @@ Wheels can move in two or three ways:
 A normal servo only moves back and forth, so we have to modify them or buy ''continuous rotation'' ones.
 
 == Two wheels ==
-[[Image: IMG_4221.JPG | thumb | right | 250px]]
+![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4221.JPG)
+
 I owe my wheels to my friend Juan (thanks!), who gave me a lot of toy parts where there was a bit of everything.
 
 If you do not want to use your inventiveness you can buy wheels ready to mount on a servo. But it's more fun to look for things you have around at home. Old toys, or bottle tops could do the work. Bear in mind they must be solid, have a strong central point where you can set screws and of course, you have to find two similar ones :-)
@@ -43,7 +44,7 @@ And if they are too small, it is possible that bottom of the box will scratch th
 If the material is slightly sticky, not to skate the minidron you can put a rubber band around the wheel, like a tire.
 
 == An Arduino ==
-[[Image: IMG_4233.JPG | thumb | right | 250px]]
+![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4233.JPG)
 An [http://www.arduino.cc/ Arduino] is a multi-purpose small circuit board, characterized by having a free (as in ''freedom'') design. That is, anyone can download the plans and assemble, or modify it at will.
 
 There is a large community of fans doing interesting things, has a very affordable price and is programmed directly from a PC using a simple USB cable.
@@ -69,7 +70,7 @@ In addition, the screen will be the ''face''of the robot, so it looks more frien
 
 == A refrigerator tray and a box of cotton swabs ==
 
-[[Image: IMG_4262.JPG | frameless | 250px]] [[Image: IMG_4238.JPG | frameless | 250px]]
+![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4238.JPG)
 
 Yes, you have read it correctly. The point is saving money using ordinary things.
 
