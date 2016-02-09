@@ -45,7 +45,7 @@ If the material is slightly sticky, not to skate the minidron you can put a rubb
 
 # An Arduino
 ![](https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4233.JPG)
-An [http://www.arduino.cc/ Arduino] is a multi-purpose small circuit board, characterized by having a free (as in ''freedom'') design. That is, anyone can download the plans and assemble, or modify it at will.
+An [Arduino](http://www.arduino.cc/) is a multi-purpose small circuit board, characterized by having a free (as in ''freedom'') design. That is, anyone can download the plans and assemble, or modify it at will.
 
 There is a large community of fans doing interesting things, has a very affordable price and is programmed directly from a PC using a simple USB cable.
 
