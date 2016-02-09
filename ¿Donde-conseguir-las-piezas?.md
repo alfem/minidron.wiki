@@ -61,7 +61,7 @@ Existen otros Arduinos más pequeños, pero no vienen con el conector USB y ya s
 
 ¿Quién no tiene uno de estos?
 
-Sobre todo en Andalucía, donde el gobierno ha distribuido [http://www.elpais.com/articulo/andalucia/Educacion/repartira/100000/ordenadores/proximo/curso/elpepuespand/20100520elpand_14/Tes más de 100.000] entre los estudiantes.
+Sobre todo en Andalucía, donde el gobierno ha distribuido [más de 100.000](http://www.elpais.com/articulo/andalucia/Educacion/repartira/100000/ordenadores/proximo/curso/elpepuespand/20100520elpand_14/Tes) entre los estudiantes.
 
 Es un cerebro estupendo, fácil de programar (en lenguajes de alto nivel), con su propia batería y su propia webcam. 
 
