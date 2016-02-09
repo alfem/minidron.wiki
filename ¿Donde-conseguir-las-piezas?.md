@@ -4,7 +4,7 @@
 
 Puedes usar cualquier caja de plástico de guardar trastos, de esas que hay en las tiendas de todo a a un euro, o cualquier contenedor que sea fácil de cortar, pero resistente.
 
-Después de mirar en varios sitios sin encontrar la caja perfecta, fui a Ikea (buscando unas ruedas en realidad) y me encontré con la caja [http://www.ikea.com/es/es/search/?query=vessla Vessla] que existe en varios colores y además ya trae ruedecitas. También compré las ruedas ''Slugger'' aunque al final no las he usado.
+Después de mirar en varios sitios sin encontrar la caja perfecta, fui a Ikea (buscando unas ruedas en realidad) y me encontré con la caja [Vessla](http://www.ikea.com/us/en/search/?query=vessla) que existe en varios colores y además ya trae ruedecitas. También compré las ruedas ''Slugger'' aunque al final no las he usado.
 
 Los puntos claves para elegir tu caja son:
 
