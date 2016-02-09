@@ -34,7 +34,7 @@ Just make a few holes. With minidrill you do it in a minute, but take care of th
 * Put the servos beside the box and draw the area to cut out with pencil or marker
 * Cut the plastic with the minidrill saw or a cutter (watch your fingers!)
 
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4212.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4207.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4212.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4207.JPG]]
 
 * Make the necessary holes to secure the servo. There is not too much room, so go slowly.
 * Fix the servo with screws outside de box and nuts inside, to avoid stumbling over the wheel.
