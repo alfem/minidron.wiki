@@ -135,6 +135,7 @@ We must also cut a slot in the cover to insert your computer screen. Thus, our r
 
 With butterfly nuts we put on and remove the tray in a second (or two). Notice that the screen is visible at the top slot while the keyboard is protected from outside tampering. If the netbook is too low, add styrofoam, sponge or any padding underneath. It must withstand the heat without melting or burning because the netbook gets quite hot.
 
-== Next ==
+
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4242.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4263.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4247.JPG]]
 
 [[Remote control software | Remote control software]]
