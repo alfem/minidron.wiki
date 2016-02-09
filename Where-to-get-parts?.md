@@ -62,7 +62,7 @@ Other Arduinos are smaller, but they do not come with USB connector and we know 
 
 Who does not have one?
 
-Especially in Andalusia, where the government has distributed over 100,000 among students.
+Especially in Andalusia, where the government has distributed [over 100.000](http://www.elpais.com/articulo/andalucia/Educacion/repartira/100000/ordenadores/proximo/curso/elpepuespand/20100520elpand_14/Tes) among students.
 
 It is a great Brain, easy to program (in high level languages), and includes its own battery and its own webcam.
 
