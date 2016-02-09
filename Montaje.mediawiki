@@ -138,7 +138,6 @@ También hay que cortar una ranura en la tapa para que asome la pantalla del ord
 
 Con unas palometas podremos poner y quitar la bandeja en un segundo (o dos). Observa que la pantalla asoma por la ranura de la tapa mientras que el teclado queda protegido de las manipulaciones ajenas. Si el netbook queda demasiado bajo, añade corcho blanco, esponja o cualquier relleno debajo. Debe resistir el calor sin fundirse o arder, porque el miniportátil se calienta bastante.
 
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4242.JPG]]
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4263.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4242.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4263.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4247.JPG]]
 
-[[Software de Control Remoto | Software de Control Remoto]]
+[[El Software de control remoto | El Software de control remoto]]
