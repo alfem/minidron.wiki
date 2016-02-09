@@ -7,8 +7,8 @@ El software necesario se divide en dos piezas:
 
 En cuanto tenga un rato lo documentaré con más claridad, pero de momento todo el sofware está versionado aquí. 
 
-http://forja.guadalinex.org/svn/minidron/
+https://github.com/alfem/minidron
 
 Descarga la versiòn en /trunk, que incluye una interfaz web de control mucho más fácil de manejar.
 
-Si te corre prisa, contacta conmigo (alfonso@el-magnifico.org)
+Si te corre prisa, contacta conmigo ("alfonso AT el-magnifico.org")

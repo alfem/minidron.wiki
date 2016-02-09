@@ -5,11 +5,12 @@ Next step is giving some kind of autonomy to the dron, converting it in a real r
 * It will need more sensors (it only has got the netbook webcam) in order to move without bumping
 * An intelligent navigation system
 * A base station to self-recharge
- 
-And if the Minidron manufacturers community thrives:
+
+And, if the Minidron manufacturers community thrives:
 
 * Minidrons Races
 * Sumo fighting Minidrons
 * Promotional Minidrons (with sponsored stickers)
+
 
 ¡A world of possibilities!
