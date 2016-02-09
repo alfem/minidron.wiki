@@ -11,7 +11,7 @@ https://github.com/alfem/minidron
 
 Download the new version in /trunk. It is fully functional including an easy web interface!
 
-If you are in a hurry, contact me (alfonso@el-magnifico.org)
+If you are in a hurry, contact me ("alfonso AT el-magnifico.org")
 
 == Next ==
 
