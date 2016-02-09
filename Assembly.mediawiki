@@ -10,16 +10,15 @@ Since the servos I bought did not turn over 90 degrees, I had to fix them. Skip 
 * Extract the big wheel (the one with a stop pin)
 * File the pin out
 * Put all gears in place (try not to touch grease)
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4194.JPG]]
 
-[[Imagen:IMG_4194.JPG|border|frameless|200px]][[Imagen:IMG_4197.JPG|border|frameless|200px]][[Imagen:IMG_4204.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4194.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4204.JPG]]
 
 * Remove the pot from the back
 * If you dare, replace it with a fixed resistor. If you are a coward (like me) just leave it out so you can adjust it later.
 * Re-set everything in place
 * Pray it works :-)
 
-[[Imagen:IMG_4200.JPG|border|frameless|200px]][[Imagen:IMG_4202.JPG|border|frameless|200px]][[Imagen:IMG_4203.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4200.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4203.JPG]]
 
 == The body == 
 
@@ -35,16 +34,18 @@ Just make a few holes. With minidrill you do it in a minute, but take care of th
 * Put the servos beside the box and draw the area to cut out with pencil or marker
 * Cut the plastic with the minidrill saw or a cutter (watch your fingers!)
 
-[[Imagen:IMG_4212.JPG|border|frameless|250px]][[Imagen:IMG_4219.JPG|border|frameless|250px]][[Imagen:IMG_4207.JPG|border|frameless|250px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4212.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4207.JPG]]
 
 * Make the necessary holes to secure the servo. There is not too much room, so go slowly.
 * Fix the servo with screws outside de box and nuts inside, to avoid stumbling over the wheel.
 
-[[Imagen:IMG_4207.JPG|border|frameless|250px]][[Imagen:IMG_4224.JPG|border|frameless|250px]][[Imagen:IMG_4225.JPG|border|frameless|250px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4207.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4224.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4225.JPG]]
 
 * To give more strength to this fixing, I added a couple of ''L'' shaped plates I bought in [http://www.superrobotica.com/S360216.htm superinventos]. They re not necessary, but I had them around.
 
-[[Image: IMG_4215.JPG | border | frameless | 250px]] [[Image: IMG_4216.JPG | border | frameless | 250px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4215.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4216.JPG]]
 
 == Wheels ==
 
@@ -65,8 +66,9 @@ You can also use an axle with two-wheel drive like a car, and add one or two mor
 
 I opted  out for the first option for simplicity. You only need a servo (continuous rotation) at each drive wheel and one (or two) caster.
 
-[[Image: IMG_4220.JPG | border | frameless | 200px]] [[Image: IMG_4221.JPG | border | frameless | 200px]]
-[[Image: IMG_4227.JPG | border | frameless | 200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4220.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4221.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4227.JPG]]
 
 With a couple of small screws I sticked the servo arm to the wheel. Eventually I had to drill a hole in the hub of the wheel to pass the screwdriver thru and screw the servo.
 
@@ -91,14 +93,16 @@ Servo wires are very thin and if you plug them into the Arduino female connector
 * Join the '''RED''' wires from both servos and plug them in the '''Power''' connector of Arduino, where it says  '''V5'''
 * Join the '''BLACK''' wires from both servos and plug them in the '''Power''' connector the Arduino, which says '''GND'''
 
-[[Image: IMG_4228.JPG | border | frameless | 200px]] [[Image: IMG_4231.JPG | border | frameless | 200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4228.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4231.JPG]]
 
 * Connect the '''WHITE''' cable from one servo to '''DIGITAL''' connector of Arduino  where it says ''1''
 * Connect the '''WHITE''' cable from the other servo to '''DIGITAL'''connector of Arduino where it says ''7''
 
 I used 1 and 7 in my program, but you could use either. Of course, It is better to choose separate numbers to avoid wires to touch during the tests.
 
-[[Image: IMG_4234.JPG | border | frameless | 200px]] [[Image: IMG_4233.JPG | border | frameless | 200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4234.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4233.JPG]]
 
  REMEMBER:
  Red Wire -> +5 V
@@ -111,19 +115,22 @@ I used 1 and 7 in my program, but you could use either. Of course, It is better 
 
 To attach the netbook under the cover of the Ikea box, you have to drill holes in refrigerator tray. Also make some holes to connect an USB cable and notebook charger, so you do not need to remove the''brain''every time it get discharged.
 
-[[Image: IMG_4239.JPG | border | frameless | 200px]] [[Image: IMG_4253.JPG | border | frameless | 200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4239.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4253.JPG]]
 
 The tray I chose has the right size for my netbook with a very little margin for the screws, so I did a cover for these not to scratch the computer. I thought about isolating them with duct tape, but they look cooler with these tubes from an antenna cable.
 
-[[Image: IMG_4256.JPG | border | frameless | 200px]] [[Image: IMG_4258.JPG | border | frameless | 200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4256.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4258.JPG]]
 
 Use the tray as a guide for marking holes in the cover of the container from Ikea. Beware of the markers, they are treacherous!
 
-[[Image: IMG_4241.JPG | border | frameless | 200px]] [[Image: IMG_4246.JPG | border | frameless | 200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4241.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4246.JPG]]
 
 We must also cut a slot in the cover to insert your computer screen. Thus, our robot will have a face that we can control remotely.
 
-[[Image: IMG_4249.JPG | border | frameless | 200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4249.JPG]]
 
 With butterfly nuts we put on and remove the tray in a second (or two). Notice that the screen is visible at the top slot while the keyboard is protected from outside tampering. If the netbook is too low, add styrofoam, sponge or any padding underneath. It must withstand the heat without melting or burning because the netbook gets quite hot.
 
