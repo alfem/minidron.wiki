@@ -11,4 +11,4 @@ http://forja.guadalinex.org/svn/minidron/
 
 Descarga la versiòn en /trunk, que incluye una interfaz web de control mucho más fácil de manejar.
 
-Si te corre prisa, contacta conmigo (alfonso@el-magnifico.org)
+Si te corre prisa, contacta conmigo ("alfonso AT el-magnifico.org")
