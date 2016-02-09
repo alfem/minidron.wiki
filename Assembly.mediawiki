@@ -39,8 +39,8 @@ Just make a few holes. With minidrill you do it in a minute, but take care of th
 * Make the necessary holes to secure the servo. There is not too much room, so go slowly.
 * Fix the servo with screws outside de box and nuts inside, to avoid stumbling over the wheel.
 
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4207.JPG]]
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4224.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4225.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4207.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4224.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4225.JPG]]
 
 * To give more strength to this fixing, I added a couple of ''L'' shaped plates I bought in [http://www.superrobotica.com/S360216.htm superinventos]. They re not necessary, but I had them around.
 
