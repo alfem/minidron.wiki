@@ -10,6 +10,7 @@ Since the servos I bought did not turn over 90 degrees, I had to fix them. Skip 
 * Extract the big wheel (the one with a stop pin)
 * File the pin out
 * Put all gears in place (try not to touch grease)
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4194.JPG]]
 
 [[Imagen:IMG_4194.JPG|border|frameless|200px]][[Imagen:IMG_4197.JPG|border|frameless|200px]][[Imagen:IMG_4204.JPG|border|frameless|200px]]
 
