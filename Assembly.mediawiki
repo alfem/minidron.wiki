@@ -11,14 +11,16 @@ Since the servos I bought did not turn over 90 degrees, I had to fix them. Skip 
 * File the pin out
 * Put all gears in place (try not to touch grease)
 
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4194.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4204.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4194.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4197.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4204.JPG]]
 
 * Remove the pot from the back
 * If you dare, replace it with a fixed resistor. If you are a coward (like me) just leave it out so you can adjust it later.
 * Re-set everything in place
 * Pray it works :-)
 
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4200.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4203.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4200.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4202.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4203.JPG]]
 
 == The body == 
 
@@ -34,12 +36,11 @@ Just make a few holes. With minidrill you do it in a minute, but take care of th
 * Put the servos beside the box and draw the area to cut out with pencil or marker
 * Cut the plastic with the minidrill saw or a cutter (watch your fingers!)
 
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4212.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4207.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4212.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4219.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4207.JPG]]
 
 * Make the necessary holes to secure the servo. There is not too much room, so go slowly.
 * Fix the servo with screws outside de box and nuts inside, to avoid stumbling over the wheel.
 
-[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4207.JPG]]
 [[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4224.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4225.JPG]]
 
 * To give more strength to this fixing, I added a couple of ''L'' shaped plates I bought in [http://www.superrobotica.com/S360216.htm superinventos]. They re not necessary, but I had them around.
