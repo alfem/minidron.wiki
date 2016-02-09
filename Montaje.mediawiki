@@ -1,4 +1,4 @@
-= Montaje =
+= Montaje 
 
 == Los servos ==
 
@@ -11,14 +11,16 @@ Como los servos que compré no giraban más de 90 grados (que es lo más frecuen
 * Lima el tope
 * Coloca de nuevo todos los engranajes en su sitio (procura no tocar la grasa)
 
-[[Imagen:IMG_4194.JPG|border|frameless|200px]][[Imagen:IMG_4197.JPG|border|frameless|200px]][[Imagen:IMG_4204.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4194.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4197.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4204.JPG]]
 
 * Saca el potenciómetro de la parte trasera
 * Si te atreves, sustitúyelo por una resistencia fija. Si eres un cobarde (como yo) simplemente déjalo fuera para poderlo ajustar más tarde.
 * Vuelve a ponerlo todo en su sitio
 * Reza porque funcione :-)
 
-[[Imagen:IMG_4200.JPG|border|frameless|200px]][[Imagen:IMG_4202.JPG|border|frameless|200px]][[Imagen:IMG_4203.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4200.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4202.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4203.JPG]]
 
 == El cuerpo ==
 
@@ -34,16 +36,19 @@ Sólo hay que hacer unos cuantos agujeros. Con un minitaladro se hacen un un min
 * Pon los servos junto a la caja y marca a lápiz o rotulador la zona justa para cortar
 * Corta el plástico con el disco de sierra del minitaladro, o con un cutter (¡cuidado con los dedos!)
 
-[[Imagen:IMG_4212.JPG|border|frameless|250px]][[Imagen:IMG_4219.JPG|border|frameless|250px]][[Imagen:IMG_4207.JPG|border|frameless|250px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4212.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4219.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4207.JPG]]
+
 
 * Haz los agujeros necesarios para fijar el servo. No hay mucho margen, así que ve despacio.
 * Fija el servo con los tornillos por fuera y las tuercas por dentro, para que no tropiecen con la rueda.
 
-[[Imagen:IMG_4207.JPG|border|frameless|250px]][[Imagen:IMG_4224.JPG|border|frameless|250px]][[Imagen:IMG_4225.JPG|border|frameless|250px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4224.JPG]][[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4225.JPG]]
 
 * Para dar más resistencia a la fijación, añadí un par de chapas en forma de ''L'' que compré en [http://www.superrobotica.com/S360216.htm superinventos]. No son imprescindibles, pero las tenía por ahí.
 
-[[Imagen:IMG_4215.JPG|border|frameless|250px]][[Imagen:IMG_4216.JPG|border|frameless|250px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4215.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/250px-IMG_4216.JPG]]
+
 
 == Ruedas ==
 
@@ -63,8 +68,9 @@ También se puede usar un eje con dos ruedas motrices, igual que un coche, y añ
 
 Me he decantado por la primera opción por sencillez. Sólo necesitas un servo (de rotación continua) en cada rueda motriz y una rueda loca.
 
-[[Imagen:IMG_4220.JPG|border|frameless|200px]][[Imagen:IMG_4221.JPG|border|frameless|200px]]
-[[Imagen:IMG_4227.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4220.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4221.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4227.JPG]]
 
 Con un par de tornillos pequeños le pegué el brazo del servo. Al final tuve que perforar un agujero en el eje de la rueda para poder meter el destornillador y fijarla al servo.
 
@@ -89,14 +95,18 @@ Los cables de servo son muy finos y si los introduces en los conectorse del ardu
 * Une los cables '''ROJOS''' de ambos servos y enchúfalos en el conector '''POWER''' del Arduino, donde dice '''5V'''
 * Une los cables '''NEGROS''' de ambos servos y enchúfalos en el conector '''POWER''' del Arduino, donde dice '''GND'''
 
-[[Imagen:IMG_4228.JPG|border|frameless|200px]][[Imagen:IMG_4231.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4228.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4231.JPG]]
+
 
 * Conecta el cable '''BLANCO''' de un servo al conector '''DIGITAL''', donde dice ''1''
 * Conecta el cable '''BLANCO''' del otro servo al conector '''DIGITAL''', donde dice ''7''
 
 Yo he usado el 1 y el 7 en el programa, pero podrías usar cualquiera. Eso sí, mejor que estén algo separados para evitar que los cables se toquen durante las pruebas.
 
-[[Imagen:IMG_4234.JPG|border|frameless|200px]][[Imagen:IMG_4233.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4234.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4233.JPG]]
+
 
  RECUERDA:
  Cable Rojo -> +5V
@@ -107,20 +117,28 @@ Yo he usado el 1 y el 7 en el programa, pero podrías usar cualquiera. Eso sí, 
 
 Para sujetar el miniportatil debajo de la tapa, hay que perforar unos agujeros en la bandeja de frigorífico. Aprovecha para hacer también algunos agujeros por donde conectarle al menos un cable USB y el cargador, asi no tendrás que desmontar el ''cerebro'' cada vez que se descargue.
 
-[[Imagen:IMG_4239.JPG|border|frameless|200px]][[Imagen:IMG_4253.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4239.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4253.JPG]]
 
 La bandeja que elegí tiene el tamaño justo para mi netbook, con un margen muy justo para los tornillos, así que le hice una funda a estos para no arañar el ordenador. Pensé en liarlos con cinta aislante, pero quedan más finos con estas fundas sacadas de un cable de antena. 
 
-[[Imagen:IMG_4256.JPG|border|frameless|200px]][[Imagen:IMG_4258.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4256.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4258.JPG]]
+
 
 Usa la bandeja como guía para marcar los agujeros en la tapa del contenedor de Ikea. Cuidado con los rotuladores ¡son muy traicioneros!
 
-[[Imagen:IMG_4241.JPG|border|frameless|200px]][[Imagen:IMG_4246.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4241.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4246.JPG]]
+
 
 También hay que cortar una ranura en la tapa para que asome la pantalla del ordenador. Así nuestro robot tendrá una cara que podremos controlar a distancia.
 
-[[Imagen:IMG_4249.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4249.JPG]]
 
 Con unas palometas podremos poner y quitar la bandeja en un segundo (o dos). Observa que la pantalla asoma por la ranura de la tapa mientras que el teclado queda protegido de las manipulaciones ajenas. Si el netbook queda demasiado bajo, añade corcho blanco, esponja o cualquier relleno debajo. Debe resistir el calor sin fundirse o arder, porque el miniportátil se calienta bastante.
 
-[[Imagen:IMG_4242.JPG|border|frameless|200px]][[Imagen:IMG_4248.JPG|border|frameless|200px]][[Imagen:IMG_4263.JPG|border|frameless|200px]][[Imagen:IMG_4247.JPG|border|frameless|200px]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4242.JPG]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/200px-IMG_4263.JPG]]
+
+[[Software de Control Remoto | Software de Control Remoto]]
