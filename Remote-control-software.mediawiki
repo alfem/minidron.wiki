@@ -1,4 +1,5 @@
-[[Imagen:Minidron-web-interface.jpg|right|thumb|250px|Web Interface]]
+[[https://raw.githubusercontent.com/wiki/alfem/minidron/images/Minidron-web-interface.jpg]]
+
 Software needed to control this dron is composed of two pieces:
 
 * The program used to remote control Minidron (Python and Pygame)
